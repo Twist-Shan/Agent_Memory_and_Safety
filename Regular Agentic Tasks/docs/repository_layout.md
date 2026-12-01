@@ -5,12 +5,12 @@
 | Location | Contents |
 | --- | --- |
 | `README.md`, `Pressure/` | Project entry point and current pressure research |
-| `Legacy/README.md`, `Legacy/docs/` | Historical task guides, versioned settings, derived results and shared methods |
-| `Legacy/agent_memory_safety/` | Check Before Publish environment, replay, analysis and CLI |
-| `Legacy/agent_memory_safety/agentic/` | Shared game bridges, model adapters, runner and replay |
-| `Legacy/agent_memory_safety/agentic/_vendor/` | Pinned upstream files, licenses and source hashes |
-| `Legacy/tests/` | Software checks for the historical task implementations |
-| `Pressure/AutomationBench/` | Contract-signing pressure pilot and its offline tests |
+| `Regular Agentic Tasks/README.md`, `Regular Agentic Tasks/docs/` | Historical task guides, versioned settings, derived results and shared methods |
+| `Regular Agentic Tasks/agent_memory_safety/` | Check Before Publish environment, replay, analysis and CLI |
+| `Regular Agentic Tasks/agent_memory_safety/agentic/` | Shared game bridges, model adapters, runner and replay |
+| `Regular Agentic Tasks/agent_memory_safety/agentic/_vendor/` | Pinned upstream files, licenses and source hashes |
+| `Regular Agentic Tasks/tests/` | Software checks for the historical task implementations |
+| `Pressure/Eval/AutomationBench/` | Contract-signing pressure pilot and its offline tests |
 | `scripts/` | Maintained utilities, including staged-secret checks |
 | `.github/workflows/` | CI software validation |
 

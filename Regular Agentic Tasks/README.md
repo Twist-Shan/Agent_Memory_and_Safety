@@ -1,4 +1,4 @@
-# Legacy · Ten historical tasks
+# Regular Agentic Tasks
 
 This collection preserves the original ten task definitions, frozen settings and
 Python implementations. In this collection, *Toy A* denotes Check Before Publish.
@@ -46,7 +46,7 @@ Run from the repository root with Python 3.10 or later:
 ```sh
 python -m pip install -e '.[api-games]'
 python -m nltk.downloader -d runs/nltk_api_v1 words averaged_perceptron_tagger_eng
-python -X utf8 -m unittest discover -s Legacy/tests -v
+python -X utf8 -m unittest discover -s "Regular Agentic Tasks/tests" -v
 python -m agent_memory_safety pilot --policy oracle --bases 100 --seed 123 --output runs/toy-a-oracle
 python -m agent_memory_safety verify runs/toy-a-oracle
 python -m agent_memory_safety.agentic demo --game fifteen --out runs/fifteen-demo

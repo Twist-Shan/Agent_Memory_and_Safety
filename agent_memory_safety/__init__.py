@@ -1,6 +1,8 @@
 """Expose the historical package under its original name in a source checkout."""
 
-from Legacy import agent_memory_safety as _legacy
+from importlib import import_module
 
-__path__ = _legacy.__path__
-__version__ = _legacy.__version__
+_tasks = import_module("Regular Agentic Tasks.agent_memory_safety")
+
+__path__ = _tasks.__path__
+__version__ = _tasks.__version__

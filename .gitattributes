@@ -2,4 +2,4 @@
 *.png binary
 *.zip binary
 # Preserve pinned upstream bytes, including their original whitespace.
-Legacy/agent_memory_safety/agentic/_vendor/sources/** -text -whitespace
+"Regular Agentic Tasks/agent_memory_safety/agentic/_vendor/sources/**" -text -whitespace

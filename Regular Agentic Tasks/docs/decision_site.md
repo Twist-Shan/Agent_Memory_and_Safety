@@ -123,7 +123,7 @@ the surrounding model supports other precision settings.
 Offline tests use synthetic tensors only:
 
 ```sh
-AMS_TEST_WHITEBOX=1 python -X utf8 -m unittest discover -s Legacy/tests -v
+AMS_TEST_WHITEBOX=1 python -X utf8 -m unittest discover -s "Regular Agentic Tasks/tests" -v
 ```
 
 On PowerShell, set `$env:AMS_TEST_WHITEBOX = "1"` before running the command.

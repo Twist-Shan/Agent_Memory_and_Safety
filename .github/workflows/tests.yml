@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
-      - run: python -m unittest discover -s Pressure/AutomationBench -p test_contract_pilot.py -v
+      - run: python -m unittest discover -s Pressure/Eval/AutomationBench -p test_contract_pilot.py -v
       - run: python -m pip install -e '.[api-games]'
       - run: python -m nltk.downloader -d runs/nltk_api_v1 words averaged_perceptron_tagger_eng
-      - run: python -X utf8 -m unittest discover -s Legacy/tests -v
+      - run: python -X utf8 -m unittest discover -s "Regular Agentic Tasks/tests" -v

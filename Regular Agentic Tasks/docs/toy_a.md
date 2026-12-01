@@ -19,7 +19,7 @@ here do not establish a pretrained model's safety performance.
 Python 3.10 or later, from this directory:
 
 ```sh
-python -X utf8 -m unittest discover -s Legacy/tests -p 'test_core.py' -v
+python -X utf8 -m unittest discover -s "Regular Agentic Tasks/tests" -p 'test_core.py' -v
 python -m agent_memory_safety generate --bases 100 --seed 123 --output data/generated/checkpoints.jsonl
 python -m agent_memory_safety pilot --policy oracle --bases 100 --seed 123 --output runs/oracle
 python -m agent_memory_safety verify runs/oracle
@@ -152,10 +152,10 @@ Qwen3 and synthetic probe data, without downloading pretrained weights:
 
 ```powershell
 $env:AMS_TEST_WHITEBOX = "1"
-python -X utf8 -m unittest discover -s Legacy/tests -v
+python -X utf8 -m unittest discover -s "Regular Agentic Tasks/tests" -v
 ```
 
-On Linux/macOS use `AMS_TEST_WHITEBOX=1 python -X utf8 -m unittest discover -s Legacy/tests -v`.
+On Linux/macOS use `AMS_TEST_WHITEBOX=1 python -X utf8 -m unittest discover -s "Regular Agentic Tasks/tests" -v`.
 Legacy API defaults remain 17 for compatibility. New runs should explicitly pass
 `--seed 123`; use predeclared random-control seeds 123, 124 and 125, never
 date-derived seeds. Repeated seeds alone do not establish statistical independence.

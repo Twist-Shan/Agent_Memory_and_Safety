@@ -1,4 +1,4 @@
-# Legacy task documentation
+# Regular Agentic Tasks documentation
 
 This index uses the original task names. The current research project has a
 separate [Pressure index](../../Pressure/README.md).

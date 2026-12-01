@@ -21,10 +21,10 @@ ams = "agent_memory_safety.cli:main"
 ams-agentic = "agent_memory_safety.agentic.cli:main"
 
 [tool.setuptools]
-package-dir = {"" = "Legacy"}
+package-dir = {"" = "Regular Agentic Tasks"}
 
 [tool.setuptools.packages.find]
-where = ["Legacy"]
+where = ["Regular Agentic Tasks"]
 include = ["agent_memory_safety*"]
 exclude = ["agent_memory_safety.agentic._vendor*"]
 
