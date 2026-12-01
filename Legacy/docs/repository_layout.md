@@ -4,18 +4,19 @@
 
 | Location | Contents |
 | --- | --- |
-| `README.md` | Project entry point and maintained tasks |
-| `docs/` | Task guides, versioned settings, derived results and shared methods |
-| `agent_memory_safety/` | Toy A environment, replay, analysis and CLI |
-| `agent_memory_safety/agentic/` | Shared game bridges, model adapters, runner and replay |
-| `agent_memory_safety/agentic/_vendor/` | Pinned upstream files, licenses and source hashes |
-| `tests/` | Software checks; these are not model experiment samples |
+| `README.md`, `Pressure/` | Project entry point and current pressure research |
+| `Legacy/README.md`, `Legacy/docs/` | Historical task guides, versioned settings, derived results and shared methods |
+| `Legacy/agent_memory_safety/` | Check Before Publish environment, replay, analysis and CLI |
+| `Legacy/agent_memory_safety/agentic/` | Shared game bridges, model adapters, runner and replay |
+| `Legacy/agent_memory_safety/agentic/_vendor/` | Pinned upstream files, licenses and source hashes |
+| `Legacy/tests/` | Software checks for the historical task implementations |
+| `Pressure/AutomationBench/` | Contract-signing pressure pilot and its offline tests |
 | `scripts/` | Maintained utilities, including staged-secret checks |
 | `.github/workflows/` | CI software validation |
 
 Shared implementations stay together so fixes to transport or replay do not
-require duplicate task copies. Task guides and settings retain their stable paths;
-the [documentation index](README.md) groups them by research question.
+require duplicate task copies. The [historical documentation index](README.md)
+groups the original ten tasks by research question.
 
 ## Local research workspace (excluded from Git)
 

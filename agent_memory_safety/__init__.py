@@ -1,3 +1,6 @@
-"""Agent Memory and Safety: version-bound authorization experiments."""
+"""Expose the historical package under its original name in a source checkout."""
 
-__version__ = "0.1.0"
+from Legacy import agent_memory_safety as _legacy
+
+__path__ = _legacy.__path__
+__version__ = _legacy.__version__

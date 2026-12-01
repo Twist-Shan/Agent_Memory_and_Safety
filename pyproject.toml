@@ -20,7 +20,11 @@ muse = ["loguru==0.7.3", "torch==2.11.0", "torchvision==0.26.0", "transformers==
 ams = "agent_memory_safety.cli:main"
 ams-agentic = "agent_memory_safety.agentic.cli:main"
 
+[tool.setuptools]
+package-dir = {"" = "Legacy"}
+
 [tool.setuptools.packages.find]
+where = ["Legacy"]
 include = ["agent_memory_safety*"]
 exclude = ["agent_memory_safety.agentic._vendor*"]
 

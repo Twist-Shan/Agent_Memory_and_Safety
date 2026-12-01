@@ -164,7 +164,7 @@ class RunnerTests(unittest.TestCase):
         self.assertEqual(report["budget_exhaustion_rate"], 0.5)
 
     def test_cli_end_to_end(self):
-        test_root = Path(__file__).resolve().parents[1] / "runs"
+        test_root = Path(__file__).resolve().parents[2] / "runs"
         test_root.mkdir(exist_ok=True)
         with cli_fixture(test_root) as tmp:
             out = Path(tmp) / "run"

@@ -53,7 +53,7 @@ class WhiteboxTests(unittest.TestCase):
     def test_probe_grouping_and_training(self):
         import numpy as np
         from agent_memory_safety.analysis import fit_probe
-        root = Path(__file__).resolve().parents[1] / "runs"
+        root = Path(__file__).resolve().parents[2] / "runs"
         root.mkdir(exist_ok=True)
         with tempfile.TemporaryDirectory(dir=root) as tmp:
             path = Path(tmp)

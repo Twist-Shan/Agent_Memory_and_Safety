@@ -27,7 +27,7 @@ defined in their task guides rather than in this environment bridge.
 Install `.[api-games]` and the NLTK resources listed in the root README. Then run:
 
 ```sh
-python -m unittest discover -s tests -p 'test_hidden_games.py' -v
+python -X utf8 -m unittest discover -s Legacy/tests -p 'test_hidden_games.py' -v
 ```
 
 Tests construct cases with seed 123, exercise answer reads and legal winning
